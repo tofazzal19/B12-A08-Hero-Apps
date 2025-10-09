@@ -103,7 +103,7 @@ body {
 
 .nav-link {
   text-decoration: none;
-  color: var(--text-secondary);
+  color: var(--text-primary);
   font-weight: 500;
   transition: color 0.3s ease;
   position: relative;
@@ -112,7 +112,8 @@ body {
 
 .nav-link:hover,
 .nav-link.active {
-  color: var(--primary-color);
+  /* color: var(--primary-color); */
+  color: linear-gradient(#632EE3 0%, #9F62F2 100%);
 }
 
 .nav-link.active::after {
@@ -122,8 +123,10 @@ body {
   left: 0;
   right: 0;
   height: 2px;
-  /* background: var(--primary-color); */
+ 
   background: linear-gradient(#632EE3 0%, #9F62F2 100%);
+    /* color: var(--primary-color);  */
+
 }
 /* Button Styles */
 .btn {
@@ -157,7 +160,7 @@ body {
 
 .btn-secondary:hover {
   background: linear-gradient(#5317df 0%, #9f62f2 100%);
-  border-color: white;
+  color: white;
   transform: translateY(-2px);
 }
 
