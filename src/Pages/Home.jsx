@@ -4,7 +4,8 @@ import { Link } from 'react-router-dom';
 import { appsData } from '../data/appsData';
 import AppCard from '../components/AppCard';
 import LoadingSpinner from '../components/LoadingSpinner';
-
+import imageMob from '../assets/hero.png'
+ 
 const Home = () => {
   const [loading, setLoading] = useState(true);
   const [featuredApps, setFeaturedApps] = useState([]);
@@ -57,6 +58,9 @@ const Home = () => {
               </a>
             </div>
           </div>
+        </div>
+        <div>
+          <img src={imageMob} alt="" />
         </div>
       </section>
 
