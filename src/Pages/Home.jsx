@@ -40,6 +40,16 @@ const Home = () => {
               experiences that truly make an impact.
             </p>
             <div className="banner-buttons">
+              
+              <a 
+                href="https://play.google.com/store" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="btn btn-secondary"
+              >
+                Play Store
+              </a>
+              
               <a 
                 href="https://www.apple.com/app-store/" 
                 target="_blank" 
@@ -48,18 +58,11 @@ const Home = () => {
               >
                 App Store
               </a>
-              <a 
-                href="https://play.google.com/store" 
-                target="_blank" 
-                rel="noopener noreferrer"
-                className="btn btn-secondary"
-              >
-                <span><i class="fa-brands fa-google-play"></i></span>Play Store
-              </a>
+              
             </div>
           </div>
         </div>
-        <div>
+        <div className='img-hero'>
           <img src={imageMob} alt="" />
         </div>
       </section>

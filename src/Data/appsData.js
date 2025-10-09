@@ -215,16 +215,12 @@ export const appsData = [
       { name: "4 star", count: 2500 },
       { name: "5 star", count: 3750 }
     ]
-  }
-  
-];
-
-[
+  },
   {
     "id": 13,
     "title": "FitTrack – Daily Fitness",
     "companyName": "HealthPlus",
-    "image": "https://i.ibb.co/Kzq8FcY6/1.webp",
+    "image": "https://i.ibb.co.com/2Qk7XGS/13.webp",
     "description": "Track workouts, steps, and nutrition in one app.",
     "size": 120,
     "reviews": 5400,
@@ -239,10 +235,10 @@ export const appsData = [
     ]
   },
   {
-    "id": 2,
+    "id":14,
     "title": "PhotoMaster – Edit Pro",
     "companyName": "ImageLab",
-    "image": "https://i.ibb.co/Kzq8FcY6/2.webp",
+    "image": "https://i.ibb.co.com/Cs7QML1k/14.jpg",
     "description": "Powerful photo editing with filters and layers.",
     "size": 180,
     "reviews": 8700,
@@ -257,10 +253,10 @@ export const appsData = [
     ]
   },
   {
-    "id": 3,
+    "id": 15,
     "title": "MindEase – Meditation & Sleep",
     "companyName": "ZenLife",
-    "image": "https://i.ibb.co/Kzq8FcY6/3.webp",
+    "image": "https://i.ibb.co.com/bjPYBYBm/15.jpg",
     "description": "Guided meditations, relaxing sounds, sleep stories.",
     "size": 95,
     "reviews": 7600,
@@ -275,10 +271,10 @@ export const appsData = [
     ]
   },
   {
-    "id": 4,
+    "id": 16,
     "title": "TravelBuddy – Trip Planner",
     "companyName": "WanderSoft",
-    "image": "https://i.ibb.co/Kzq8FcY6/4.webp",
+    "image": "https://i.ibb.co.com/d0MN9H5F/16.webp",
     "description": "Organize itineraries, hotels, maps in one place.",
     "size": 210,
     "reviews": 5200,
@@ -293,10 +289,10 @@ export const appsData = [
     ]
   },
   {
-    "id": 5,
+    "id": 17,
     "title": "LearnGenius – Brain Games",
     "companyName": "Cerebro",
-    "image": "https://i.ibb.co/Kzq8FcY6/5.webp",
+    "image": "https://i.ibb.co.com/My3BMV8W/17.png",
     "description": "Puzzle, memory & logic games to boost your mind.",
     "size": 135,
     "reviews": 6500,
@@ -311,10 +307,10 @@ export const appsData = [
     ]
   },
   {
-    "id": 6,
+    "id": 18,
     "title": "CookEasy – Recipe Book",
     "companyName": "YummyTech",
-    "image": "https://i.ibb.co/Kzq8FcY6/6.webp",
+    "image": "https://i.ibb.co.com/MDV820Xj/18.jpg",
     "description": "Thousands of recipes with step-by-step videos.",
     "size": 160,
     "reviews": 4800,
@@ -329,10 +325,10 @@ export const appsData = [
     ]
   },
   {
-    "id": 7,
+    "id": 19,
     "title": "MusicFlow – Streaming",
     "companyName": "TuneWave",
-    "image": "https://i.ibb.co/Kzq8FcY6/7.webp",
+    "image": "https://i.ibb.co.com/MyWNGFLz/19.jpg",
     "description": "Stream millions of songs ad-free.",
     "size": 200,
     "reviews": 10200,
@@ -347,10 +343,10 @@ export const appsData = [
     ]
   },
   {
-    "id": 8,
+    "id": 20,
     "title": "ShopQuick – Smart Shopping",
     "companyName": "DealMart",
-    "image": "https://i.ibb.co/Kzq8FcY6/8.webp",
+    "image": "https://i.ibb.co.com/KcvyyxMG/20.jpg",
     "description": "Find best deals and compare prices instantly.",
     "size": 140,
     "reviews": 9700,
@@ -365,10 +361,10 @@ export const appsData = [
     ]
   },
   {
-    "id": 9,
+    "id": 21,
     "title": "WeatherPro – Live Updates",
     "companyName": "SkyView",
-    "image": "https://i.ibb.co/Kzq8FcY6/9.webp",
+    "image": "https://i.ibb.co.com/gZT1z8Qf/21.jpg",
     "description": "Real-time weather, alerts & forecasts.",
     "size": 85,
     "reviews": 4300,
@@ -383,10 +379,10 @@ export const appsData = [
     ]
   },
   {
-    "id": 10,
+    "id": 22,
     "title": "SleepWell – Sleep Tracker",
     "companyName": "DreamSoft",
-    "image": "https://i.ibb.co/Kzq8FcY6/10.webp",
+    "image": "https://i.ibb.co.com/YT0dcLTS/22.jpg",
     "description": "Monitor sleep cycles & improve rest quality.",
     "size": 70,
     "reviews": 5600,
@@ -401,10 +397,10 @@ export const appsData = [
     ]
   },
   {
-    "id": 11,
+    "id": 23,
     "title": "NewsPulse – Daily News",
     "companyName": "Gazette",
-    "image": "https://i.ibb.co/Kzq8FcY6/11.webp",
+    "image": "https://i.ibb.co.com/sp1RY3Rq/23.jpg",
     "description": "Personalized news feed & breaking alerts.",
     "size": 110,
     "reviews": 7300,
@@ -419,10 +415,10 @@ export const appsData = [
     ]
   },
   {
-    "id": 12,
+    "id": 24,
     "title": "LanguageLearn – Quick Study",
     "companyName": "EduQuick",
-    "image": "https://i.ibb.co/Kzq8FcY6/12.webp",
+    "image": "https://i.ibb.co.com/NgLcYfYx/24.jpg",
     "description": "Interactive language learning app with speech recognition and personalized lessons.",
     "size": 256,
     "reviews": 8200,
@@ -437,7 +433,7 @@ export const appsData = [
     ]
   },
   {
-    "id": 13,
+    "id": 25,
     "title": "WalletGuard – Expense Tracker",
     "companyName": "FinancePro",
     "image": "https://i.ibb.co/Kzq8FcY6/13.webp",
@@ -455,7 +451,7 @@ export const appsData = [
     ]
   },
   {
-    "id": 14,
+    "id": 26,
     "title": "EventEase – Planner",
     "companyName": "OrganizeIt",
     "image": "https://i.ibb.co/Kzq8FcY6/14.webp",
@@ -473,7 +469,7 @@ export const appsData = [
     ]
   },
   {
-    "id": 15,
+    "id":27,
     "title": "LanguageKids – Learn Early",
     "companyName": "BrightStart",
     "image": "https://i.ibb.co/Kzq8FcY6/15.webp",
@@ -491,7 +487,7 @@ export const appsData = [
     ]
   },
   {
-    "id": 16,
+    "id": 28,
     "title": "PhotoShare – Social",
     "companyName": "SnapFun",
     "image": "https://i.ibb.co/Kzq8FcY6/16.webp",
@@ -509,7 +505,7 @@ export const appsData = [
     ]
   },
   {
-    "id": 17,
+    "id": 29,
     "title": "CycleSafe – Bike Tracker",
     "companyName": "RideSecure",
     "image": "https://i.ibb.co/Kzq8FcY6/17.webp",
@@ -527,7 +523,7 @@ export const appsData = [
     ]
   },
   {
-    "id": 18,
+    "id": 30,
     "title": "HealthPulse – Heart Monitor",
     "companyName": "BioSense",
     "image": "https://i.ibb.co/Kzq8FcY6/18.webp",
@@ -545,7 +541,7 @@ export const appsData = [
     ]
   },
   {
-    "id": 19,
+    "id": 31,
     "title": "LanguagePro – Fluent Talk",
     "companyName": "LinguaMax",
     "image": "https://i.ibb.co/Kzq8FcY6/19.webp",
@@ -563,7 +559,7 @@ export const appsData = [
     ]
   },
   {
-    "id": 20,
+    "id": 32,
     "title": "SecureVault – Password Manager",
     "companyName": "LockBox",
     "image": "https://i.ibb.co/Kzq8FcY6/20.webp",
@@ -581,7 +577,7 @@ export const appsData = [
     ]
   },
   {
-    "id": 21,
+    "id": 33,
     "title": "QuizMaster – Trivia Games",
     "companyName": "FunBrain",
     "image": "https://i.ibb.co/Kzq8FcY6/21.webp",
@@ -599,7 +595,7 @@ export const appsData = [
     ]
   },
   {
-    "id": 22,
+    "id": 34,
     "title": "YogaFlow – Yoga & Stretch",
     "companyName": "ZenFlex",
     "image": "https://i.ibb.co/Kzq8FcY6/22.webp",
@@ -617,7 +613,7 @@ export const appsData = [
     ]
   },
   {
-    "id": 23,
+    "id": 35,
     "title": "MovieHub – Watch Trailers",
     "companyName": "CineStream",
     "image": "https://i.ibb.co/Kzq8FcY6/23.webp",
@@ -635,7 +631,7 @@ export const appsData = [
     ]
   },
   {
-    "id": 24,
+    "id": 36,
     "title": "RecipeGO – Meal Planner",
     "companyName": "FoodFlow",
     "image": "https://i.ibb.co/Kzq8FcY6/24.webp",
@@ -653,7 +649,7 @@ export const appsData = [
     ]
   },
   {
-    "id": 25,
+    "id": 37,
     "title": "LangChat – Talk with AI",
     "companyName": "ConversAI",
     "image": "https://i.ibb.co/Kzq8FcY6/25.webp",
@@ -671,7 +667,7 @@ export const appsData = [
     ]
   },
   {
-    "id": 26,
+    "id": 38,
     "title": "FitCam – Workout Camera",
     "companyName": "MoveVision",
     "image": "https://i.ibb.co/Kzq8FcY6/26.webp",
@@ -689,7 +685,7 @@ export const appsData = [
     ]
   },
   {
-    "id": 27,
+    "id": 39,
     "title": "SleepSounds – Relax & Sleep",
     "companyName": "QuietTime",
     "image": "https://i.ibb.co/Kzq8FcY6/27.webp",
@@ -707,7 +703,7 @@ export const appsData = [
     ]
   },
   {
-    "id": 28,
+    "id": 40,
     "title": "TranslateNow – Instant Translate",
     "companyName": "LinguaTech",
     "image": "https://i.ibb.co/Kzq8FcY6/28.webp",
@@ -725,7 +721,7 @@ export const appsData = [
     ]
   },
   {
-    "id": 29,
+    "id": 41,
     "title": "MindMap – Brainstorm Tool",
     "companyName": "IdeaForge",
     "image": "https://i.ibb.co/Kzq8FcY6/29.webp",
@@ -743,7 +739,7 @@ export const appsData = [
     ]
   },
   {
-    "id": 30,
+    "id": 42,
     "title": "StudyBuddy – Flashcards",
     "companyName": "LearnEase",
     "image": "https://i.ibb.co/Kzq8FcY6/30.webp",
@@ -760,4 +756,8 @@ export const appsData = [
       { "name": "5 star", "count": 3940 }
     ]
   }
-]
+
+  
+];
+
+
