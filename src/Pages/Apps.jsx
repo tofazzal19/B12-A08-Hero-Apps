@@ -1,4 +1,4 @@
-
+// src/pages/Apps.jsx
 import React, { useState, useEffect } from 'react';
 import { appsData } from '../data/appsData';
 import AppCard from '../components/AppCard';

@@ -1,4 +1,4 @@
-
+// src/pages/Home.jsx
 import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { appsData } from '../data/appsData';
@@ -29,10 +29,10 @@ const Home = () => {
   return (
     <div className="home">
       {/* Banner Section */}
-      <section className="banner">
+      <section className="banner ">
         <div className="container">
-          <div className="banner-content">
-            <h1>We Build Productive Apps</h1>
+          <div className="banner-content product-color">
+            <h1>We Build <br/><span >Productive</span> Apps</h1>
             <p>
               At HERO.IO, we craft innovative apps designed to make everyday life simpler, 
               smarter, and more exciting. Our goal is to turn your ideas into digital 
@@ -53,7 +53,7 @@ const Home = () => {
                 rel="noopener noreferrer"
                 className="btn btn-secondary"
               >
-                Play Store
+                <span><i class="fa-brands fa-google-play"></i></span>Play Store
               </a>
             </div>
           </div>

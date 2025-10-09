@@ -1,4 +1,4 @@
-
+// src/contexts/LoadingContext.jsx
 import React, { createContext, useContext, useState } from 'react';
 
 const LoadingContext = createContext();

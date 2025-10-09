@@ -1,3 +1,4 @@
+// src/components/AppCard.jsx
 import { Link } from 'react-router-dom';
 
 const AppCard = ({ app }) => {
