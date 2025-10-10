@@ -5,7 +5,8 @@ import { appsData } from '../data/appsData';
 import AppCard from '../components/AppCard';
 import LoadingSpinner from '../components/LoadingSpinner';
 import imageMob from '../assets/hero.png'
- 
+import { FaGooglePlay } from "react-icons/fa6";
+import { FaAppStoreIos } from "react-icons/fa";
 const Home = () => {
   const [loading, setLoading] = useState(true);
   const [featuredApps, setFeaturedApps] = useState([]);
@@ -32,8 +33,8 @@ const Home = () => {
       {/* Banner Section */}
       <section className="banner ">
         <div className="container">
-          <div className="banner-content product-color">
-            <h1>We Build <br/><span >Productive</span> Apps</h1>
+          <div className="banner-content ">
+            <h1>We Build <br/><span className='text-blue' >Productive</span> Apps</h1>
             <p>
               At HERO.IO, we craft innovative apps designed to make everyday life simpler, 
               smarter, and more exciting. Our goal is to turn your ideas into digital 
@@ -47,7 +48,7 @@ const Home = () => {
                 rel="noopener noreferrer"
                 className="btn btn-secondary"
               >
-                Play Store
+                <FaGooglePlay />  Play Store
               </a>
               
               <a 
@@ -56,19 +57,22 @@ const Home = () => {
                 rel="noopener noreferrer"
                 className="btn btn-primary"
               >
-                App Store
+                <FaAppStoreIos />  App Store
               </a>
               
             </div>
           </div>
         </div>
-        <div className='img-hero'>
+        <div className='banner-image'>
           <img src={imageMob} alt="" />
         </div>
       </section>
 
       {/* Stats Section */}
       <section className="stats">
+        <div className='stat-title'>
+          <h1 >Trusted By Millions, Built For You</h1>
+        </div>
         <div className="container">
           <div className="stats-grid">
             <div className="stat-card stat-card-1">
